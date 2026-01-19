@@ -1,0 +1,6 @@
+/target/
+/udp-transfer
+*.exe
+*.dll
+*.pdb
+.DS_Store
